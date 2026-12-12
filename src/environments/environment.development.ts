@@ -1,8 +1,8 @@
 // DEVELOPMENT values (used by `ng serve`).
 export const environment = {
   production: false,
-  apiUrl: 'http://localhost:4000/api/v1',
-  socketUrl: 'http://localhost:4000',
+  apiUrl: 'https://gamerzhood-backend.onrender.com/api/v1',
+  socketUrl: 'https://gamerzhood-backend.onrender.com',
   business: {
     name: 'Gamerzhood',
     whatsapp: '919607751519',
