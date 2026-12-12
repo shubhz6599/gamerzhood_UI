@@ -7,7 +7,7 @@ export const environment = {
     name: 'Gamerzhood',
     whatsapp: '919999999999', // country code + number, no + or spaces
     phoneDisplay: '+91 99999 99999',
-    address: 'Your shop address, Ahilyanagar, Maharashtra',
-    mapsUrl: 'https://maps.google.com/?q=Ahilyanagar',
+    address: '1st Floor, Solitaire Business Hub, Chitale Road, Ahilyanagar, Maharashtra',
+    mapsUrl: 'https://maps.app.goo.gl/SuqjL9ns8kxq9e43A',
   },
 };
