@@ -1,0 +1,17 @@
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+import { BootLoader, XpBar } from './shared/loaders';
+import { ToastHost } from './shared/toast-host';
+
+@Component({
+  selector: 'app-root',
+  imports: [RouterOutlet, ToastHost, XpBar, BootLoader],
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  template: `
+    <app-boot-loader />
+    <app-xp-bar />
+    <router-outlet />
+    <app-toast-host />
+  `,
+})
+export class App {}
